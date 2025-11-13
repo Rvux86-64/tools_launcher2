@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+                        @import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+
+            a{                text-decoration:none;
+              color:white;
+                border: 2px solid var(--bgcolor);
+                box-shadow: 0 0 5px var(--bgcolor);
+            }
+            h1{
+                position:absolute;
+                top:10px;
+                color:#00ff00;
+                font-family:Asimovian;
+                font-size:50px;
+            }
+            :root{
+                --bgcolor:#f00;
+            }
+            #canvas{
+               --bgcolor:#f00; 
+            }
+            #drive{
+                --bgcolor:#ffaa00;
+            }
+            #des{
+                --bgcolor:#ff0;
+            }
+            #google{
+                --bgcolor:#0f0;
+            }
+            #github{
+                --bgcolor:#00f;
+            }
+            #vscode{
+                --bgcolor:#f0f;
+            }
+            .neonbox { 
+                      font-family:Asimovian;
+                      justify-content: center;
+                      align-items: center;
+                      text-decoration:none;
+                      top:100px;
+                      background: transparent;
+                      color: #ffffff;
+                      padding:18px 20px;
+                      transition: all 0.5s ease;
+                      border-radius: 10px;
+                     }
+            a:hover{
+                box-shadow: 0 0 20px var(--bgcolor), 0 0 40px var(--bgcolor);
+                color:black;
+                background-color: var(--bgcolor);
+            }
+
+            body{
+                background-color:black;
+                height: 100vh;
+                width: 100vw;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap:10px;
+            }
+        </style>
+    </head>
+    <h1>Quick access to tools. By: Hamza Siddiqui</h1>
+    <a id="canvas" class="neonbox" href="https://canvas.keystoneschool.org">Canvas</a>
+    <a id="drive" class="neonbox" href="https://drive.google.com">Google drive</a>
+    <a id="des" class="neonbox" href="https://learning.amplify.com/home/student/?state=52cbc336-d5fc-4a21-8650-61f4c58fe303&session_state=89a73dbd-7f74-4898-8fe2-b072d5e28240&code=6ba1832f-ab6c-42cd-b47b-89cccb8f63ba.89a73dbd-7f74-4898-8fe2-b072d5e28240.844899f7-1da4-4b86-8db7-37048b20bd57">Desmos</a>
+    <a id="google" class="neonbox" href="http://www.google.com/">Google</a>
+    <a id="github" class="neonbox" href="https://github.com/">Github</a>
+    <a href="https://vscode.dev/" class="neonbox" id="vscode">Visual Studio Code</a>
+
+</html>
